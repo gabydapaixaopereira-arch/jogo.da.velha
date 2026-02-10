@@ -1,0 +1,80 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Título */
+h1 {
+    margin-bottom: 15px;
+    font-size: 32px;
+}
+
+/* Mensagem de status */
+#mensagem {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Botão de reiniciar */
+#reiniciar {
+    padding: 10px 22px;
+    margin-bottom: 25px;
+    font-size: 16px;
+
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+#reiniciar:hover {
+    background-color: black;
+    color: white;
+}
+
+/* Tabuleiro */
+.tabuleiro {
+    width: 320px;
+    height: 320px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+/* Casas */
+.casa {
+    border: 2px solid black;
+    font-size: 64px;
+    font-weight: bold;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    user-select: none;
+
+    transition: background-color 0.2s ease;
+}
+
+.casa:hover {
+    background-color: #f2f2f2;
+}
